@@ -26,5 +26,5 @@ Then visit `http://localhost:8000`.
 
 ## Project links
 
-- GitHub: https://github.com/OmarMusa15/omar-website-
+- GitHub: https://github.com/omarmusayev153-web/website-omar_Site
 - LinkedIn: https://www.linkedin.com/in/omar-musayev-37683339b
